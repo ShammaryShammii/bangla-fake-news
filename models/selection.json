@@ -1,0 +1,43 @@
+{
+  "final_model": "svm",
+  "chosen_by": "highest macro F1 on the validation set",
+  "models": {
+    "logreg": {
+      "features": "word",
+      "params": {
+        "C": 1.0,
+        "imbalance": "none"
+      },
+      "val_macro_f1": 0.8496130944211191,
+      "val_pr_auc": 0.7854283300005328
+    },
+    "nb": {
+      "features": "word",
+      "params": {
+        "alpha": 0.1,
+        "imbalance": "oversampling"
+      },
+      "val_macro_f1": 0.839169298855071,
+      "val_pr_auc": 0.7524021290971813
+    },
+    "svm": {
+      "features": "word+char",
+      "params": {
+        "C": 1.0,
+        "imbalance": "none"
+      },
+      "val_macro_f1": 0.9037158949488503,
+      "val_pr_auc": 0.8701370167168003
+    },
+    "lgbm": {
+      "features": "word+char",
+      "params": {
+        "trees": 300,
+        "leaves": 31,
+        "imbalance": "class weights"
+      },
+      "val_macro_f1": 0.8872658854040733,
+      "val_pr_auc": 0.8197091821496313
+    }
+  }
+}
