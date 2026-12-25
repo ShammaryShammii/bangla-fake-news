@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# The dataset is too large for GitHub (Authentic-48K.csv is 244 MB): see data/README.md
+data/raw/*.csv
+data/processed/*.csv
