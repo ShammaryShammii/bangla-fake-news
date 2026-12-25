@@ -1,0 +1,42 @@
+{
+  "raw_rows": 49977,
+  "raw_fake": 1299,
+  "dropped_empty_or_too_short": 8,
+  "dropped_duplicates": 361,
+  "dropped_duplicates_fake": 99,
+  "clean_rows": 49608,
+  "clean_fake": 1200,
+  "near_copy_groups": 3507,
+  "splits": {
+    "train": {
+      "rows": 34800,
+      "fake": 839,
+      "types": {
+        "Authentic": 33961,
+        "Satire": 726,
+        "Misleading": 57,
+        "Clickbait": 56
+      }
+    },
+    "val": {
+      "rows": 7405,
+      "fake": 177,
+      "types": {
+        "Authentic": 7228,
+        "Satire": 153,
+        "Misleading": 12,
+        "Clickbait": 12
+      }
+    },
+    "test": {
+      "rows": 7403,
+      "fake": 184,
+      "types": {
+        "Authentic": 7219,
+        "Satire": 159,
+        "Clickbait": 13,
+        "Misleading": 12
+      }
+    }
+  }
+}

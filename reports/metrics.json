@@ -1,0 +1,183 @@
+{
+  "final_model": "svm",
+  "test_rows": 7403,
+  "test_fake": 184,
+  "models": {
+    "logreg": {
+      "accuracy": 0.9854113197352424,
+      "macro_precision": 0.8974557830967564,
+      "macro_recall": 0.7700768503405867,
+      "macro_f1": 0.8209506729992314,
+      "fake_precision": 0.8064516129032258,
+      "fake_recall": 0.5434782608695652,
+      "fake_f1": 0.6493506493506493,
+      "pr_auc": 0.7093518790706583,
+      "confusion": [
+        [
+          7195,
+          24
+        ],
+        [
+          84,
+          100
+        ]
+      ],
+      "macro_f1_ci": [
+        0.7878695869357305,
+        0.8500669828411511
+      ],
+      "fake_f1_ci": [
+        0.5833262711864408,
+        0.7062706270627063
+      ],
+      "features": "word",
+      "params": {
+        "C": 1.0,
+        "imbalance": "none"
+      }
+    },
+    "nb": {
+      "accuracy": 0.9828447926516277,
+      "macro_precision": 0.8671896625781511,
+      "macro_recall": 0.7316870637267597,
+      "macro_f1": 0.7832482208450631,
+      "fake_precision": 0.7478260869565218,
+      "fake_recall": 0.4673913043478261,
+      "fake_f1": 0.5752508361204013,
+      "pr_auc": 0.6514439070799296,
+      "confusion": [
+        [
+          7190,
+          29
+        ],
+        [
+          98,
+          86
+        ]
+      ],
+      "macro_f1_ci": [
+        0.7452494506610782,
+        0.8150880067268717
+      ],
+      "fake_f1_ci": [
+        0.5,
+        0.6380924902306181
+      ],
+      "features": "word",
+      "params": {
+        "alpha": 0.1,
+        "imbalance": "oversampling"
+      }
+    },
+    "svm": {
+      "accuracy": 0.9916250168850466,
+      "macro_precision": 0.9582926749934947,
+      "macro_recall": 0.8606511651017544,
+      "macro_f1": 0.9033466251570929,
+      "fake_precision": 0.9236111111111112,
+      "fake_recall": 0.7228260869565217,
+      "fake_f1": 0.8109756097560976,
+      "pr_auc": 0.8439696995622924,
+      "confusion": [
+        [
+          7208,
+          11
+        ],
+        [
+          51,
+          133
+        ]
+      ],
+      "macro_f1_ci": [
+        0.8755584872653334,
+        0.9251405406084808
+      ],
+      "fake_f1_ci": [
+        0.756370523415978,
+        0.8532562920384009
+      ],
+      "features": "word+char",
+      "params": {
+        "C": 1.0,
+        "imbalance": "none"
+      }
+    },
+    "lgbm": {
+      "accuracy": 0.9860867215993516,
+      "macro_precision": 0.8969599031967814,
+      "macro_recall": 0.7889600661298386,
+      "macro_f1": 0.833985011581722,
+      "fake_precision": 0.8045112781954887,
+      "fake_recall": 0.5815217391304348,
+      "fake_f1": 0.6750788643533123,
+      "pr_auc": 0.737657617763975,
+      "confusion": [
+        [
+          7193,
+          26
+        ],
+        [
+          77,
+          107
+        ]
+      ],
+      "macro_f1_ci": [
+        0.8020711455748059,
+        0.8633814815606213
+      ],
+      "fake_f1_ci": [
+        0.6119284152485978,
+        0.7322406963890935
+      ],
+      "features": "word+char",
+      "params": {
+        "trees": 300,
+        "leaves": 31,
+        "imbalance": "class weights"
+      }
+    }
+  },
+  "always_authentic": {
+    "accuracy": 0.9751452114007835,
+    "macro_f1": 0.4937081110655177,
+    "fake_f1": 0.0
+  },
+  "final_by_type": {
+    "Authentic": {
+      "total": 7219,
+      "correct": 7208
+    },
+    "Satire": {
+      "total": 159,
+      "correct": 120
+    },
+    "Clickbait": {
+      "total": 13,
+      "correct": 5
+    },
+    "Misleading": {
+      "total": 12,
+      "correct": 8
+    }
+  },
+  "final_headline_only": {
+    "accuracy": 0.9693367553694449,
+    "macro_precision": 0.6677748276818997,
+    "macro_recall": 0.634724489119895,
+    "macro_f1": 0.6492585925311376,
+    "fake_precision": 0.35374149659863946,
+    "fake_recall": 0.2826086956521739,
+    "fake_f1": 0.31419939577039274,
+    "pr_auc": 0.309198839894934,
+    "confusion": [
+      [
+        7124,
+        95
+      ],
+      [
+        132,
+        52
+      ]
+    ]
+  }
+}

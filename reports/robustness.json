@@ -1,0 +1,56 @@
+{
+  "unseen_site": {
+    "channeldhaka.news": {
+      "articles": 346,
+      "found_when_unseen": 0.3988439306358382,
+      "test_articles": 56,
+      "test_found_when_unseen": 0.4107142857142857,
+      "test_found_when_seen": 0.5357142857142857,
+      "false_alarm_rate": 0.0013852334118298934
+    },
+    "earki.com": {
+      "articles": 285,
+      "found_when_unseen": 0.4807017543859649,
+      "test_articles": 43,
+      "test_found_when_unseen": 0.5116279069767442,
+      "test_found_when_seen": 0.8604651162790697,
+      "false_alarm_rate": 0.0019393267765618507
+    },
+    "motikontho.wordpress.com": {
+      "articles": 195,
+      "found_when_unseen": 0.12307692307692308,
+      "test_articles": 31,
+      "test_found_when_unseen": 0.03225806451612903,
+      "test_found_when_seen": 0.8709677419354839,
+      "false_alarm_rate": 0.0013852334118298934
+    },
+    "bengalbeats.com": {
+      "articles": 192,
+      "found_when_unseen": 0.953125,
+      "test_articles": 26,
+      "test_found_when_unseen": 0.9230769230769231,
+      "test_found_when_seen": 0.9615384615384616,
+      "false_alarm_rate": 0.0015237567530128828
+    }
+  },
+  "without_cleaning": {
+    "accuracy": 0.9928407402404431,
+    "macro_precision": 0.9483649967799885,
+    "macro_recall": 0.8983483350096666,
+    "macro_f1": 0.9217983554014302,
+    "fake_precision": 0.901840490797546,
+    "fake_recall": 0.7989130434782609,
+    "fake_f1": 0.8472622478386167,
+    "pr_auc": 0.9208359045440584,
+    "confusion": [
+      [
+        7203,
+        16
+      ],
+      [
+        37,
+        147
+      ]
+    ]
+  }
+}
